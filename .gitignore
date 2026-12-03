@@ -1,0 +1,33 @@
+.env
+.venv/
+__pycache__/
+credentials.json
+token.json
+service_account.json
+# Секретные данные
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+service_account.json
+client_secret*.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Логи
+*.log
+
+# IDE
+.vscode/
+# Visual Studio
+.vs/
+
+# Дополнительные временные файлы
+__pycache__/
+.pytest_cache/
+*.log
